@@ -78,8 +78,7 @@ To create a binary seed from the KeyPhrase, we use the PBKDF2 function with a Ke
 in UTF-8 NFKD) used as the salt. The iteration count is set to 2048 and HMAC-SHA512 is used as
 the pseudo-random function. The length of the derived key is 512 bits (= 64 bytes).
 
-This seed can be later used to generate deterministic wallets using BIP-0032 or
-similar methods.
+This seed can be later used to generate deterministic Addresses on the EARTH Network.
 
 The conversion of the KeyPhrase to a binary seed is completely independent
 from generating the KeyPhrase. This results in rather simple code; there are no
