@@ -5,7 +5,7 @@
   Created: 2019-12-01
 </pre>
 
-==Abstract==
+## Abstract
 
 This specification describes the implementation of a keyphrase from which to deterministically create Addresses on the EARTH Network. A KeyPhrase is a group of easy to remember words.
 
@@ -14,7 +14,7 @@ binary seed. This seed can be later used to deterministically create Addresses o
 
 This specification is based on the [BIP39 proposal](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) and improves on it where needed.
 
-==Motivation==
+## Motivation
 
 A keyphrase is superior for human interaction compared to the
 handling of raw binary or hexadecimal representations of an address seed. A keyphrase is a human readable sentence 
@@ -24,7 +24,7 @@ This guide is meant to be a way to transport computer-generated randomness with
 a human readable transcription. It's not a way to process user-created
 sentences (also known as brainwallets) into a wallet seed.
 
-==Generating the keyphrase==
+## Generating the KeyPhrase
 
 The mnemonic must encode entropy in a multiple of 32 bits. With more entropy
 security is improved but the sentence length increases. We refer to the
@@ -54,7 +54,7 @@ MS = (ENT + CS) / 11
 |  256  |  8 |   264  |  24  |
 </pre>
 
-==Wordlist==
+## Wordlist
 
 An ideal wordlist has the following characteristics:
 
@@ -75,7 +75,7 @@ c) sorted wordlists
 The wordlist can contain native characters, but they must be encoded in UTF-8
 using Normalization Form Compatibility Decomposition (NFKD).
 
-==From keyphrase to seed==
+## From keyPhrase to seed
 
 A user may decide to protect their keyphrase with a passphrase. If a passphrase is not
 present, an empty string "" is used instead.
@@ -103,7 +103,7 @@ The described method also provides plausible deniability, because every passphra
 generates a valid seed (and thus a deterministic address) but only the correct one
 will make the desired address available.
 
-==Wordlists==
+## Wordlists
 
 * [English](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/english.txt)
 * [Spanish](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/spanish.txt)
@@ -111,10 +111,10 @@ will make the desired address available.
 * [French](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/french.txt)
 * [Korean](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/korean.txt)
 * [Japanese](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/japanese.txt)
-* [Chinese Traditional](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/chinese-traditional.txt)
-* [Chinese Simplified](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/chinese-simplified.txt)
+* [Chinese Traditional](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/chinese_traditional.txt)
+* [Chinese Simplified](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/chinese_simplified.txt)
 
-==Reference Implementation==
+## Reference Implementation
 
 Reference implementation including wordlists is available from
 
