@@ -2,6 +2,7 @@
   KeyPhrase Specification
   Title: KeyPhrase for generating deterministic keys
   Author: Gabriel Cardona <https://www.earth.engineering>
+  Version: 0.0.1
   Created: 2019-12-01
 </pre>
 
