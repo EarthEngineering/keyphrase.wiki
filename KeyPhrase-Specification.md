@@ -7,22 +7,16 @@
 
 ## Abstract
 
-This specification describes the implementation of a keyphrase from which to deterministically create Addresses on the [EARTH Network](https://www.earth.engineering). A KeyPhrase is a group of easy to remember words.
-
-Creating a KeyPhrase consists of two parts: generating the keyphrase and converting it into a
-binary seed. This seed can be later used to deterministically create Addresses on the EARTH Network
+This specification describes the implementation of a KeyPhrase from which to deterministically create Addresses on the [EARTH Network](https://www.earth.engineering). A KeyPhrase is a group of easy to remember words and creating a KeyPhrase consists of two parts: generating the KeyPhrase and converting it into a
+binary seed.
 
 This specification is based on the [BIP39 proposal](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) and improves on it where needed.
 
 ## Motivation
 
-A keyphrase is superior for human interaction compared to the
-handling of raw binary or hexadecimal representations of an address seed. A keyphrase is a human readable sentence 
-which could be written on paper or spoken over the telephone.
+Leveraging cryptography to enable digital identity is incredibly powerful but we need a simple, dependable and secure way for humans to deterministically generate addresses.  KeyPhrases are meant to be a way to transport computer-generated randomness with a human readable transcription. 
 
-This guide is meant to be a way to transport computer-generated randomness with
-a human readable transcription. It's not a way to process user-created
-sentences (also known as brainwallets) into a wallet seed.
+They're a human readable sentence which could be written on paper or spoken over the telephone and are superior for human interaction compared to the handling of raw binary or hexadecimal representations of an address seed.
 
 ## Generating the KeyPhrase
 
