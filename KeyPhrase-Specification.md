@@ -7,7 +7,7 @@
 
 ## Abstract
 
-This specification describes the implementation of a keyphrase from which to deterministically create Addresses on the EARTH Network. A KeyPhrase is a group of easy to remember words.
+This specification describes the implementation of a keyphrase from which to deterministically create Addresses on the [EARTH Network](https://www.earth.engineering). A KeyPhrase is a group of easy to remember words.
 
 Creating a KeyPhrase consists of two parts: generating the keyphrase and converting it into a
 binary seed. This seed can be later used to deterministically create Addresses on the EARTH Network
@@ -75,7 +75,7 @@ c) sorted wordlists
 The wordlist can contain native characters, but they must be encoded in UTF-8
 using Normalization Form Compatibility Decomposition (NFKD).
 
-## From keyPhrase to seed
+## From KeyPhrase to Seed
 
 A user may decide to protect their keyphrase with a passphrase. If a passphrase is not
 present, an empty string "" is used instead.
