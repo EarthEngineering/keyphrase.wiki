@@ -106,8 +106,13 @@ will make the desired address available.
 ==Wordlists==
 
 * [English](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/english.txt)
-* [Spanish](./src/langs/spanish.txt)
-
+* [Spanish](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/spanish.txt)
+* [Italian](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/italian.txt)
+* [French](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/french.txt)
+* [Korean](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/korean.txt)
+* [Japanese](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/japanese.txt)
+* [Chinese Traditional](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/chinese-traditional.txt)
+* [Chinese Simplified](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/chinese-simplified.txt)
 
 ==Reference Implementation==
 
