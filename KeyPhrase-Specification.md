@@ -2,7 +2,7 @@
   KeyPhrase Specification
   Title: KeyPhrase for generating deterministic Addresses
   Author: Gabriel Cardona <https://www.earth.engineering>
-  Version: 0.0.1
+  Version: 0.1.0
   Created: 2019-12-01
 </pre>
 
