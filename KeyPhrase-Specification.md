@@ -1,6 +1,6 @@
 <pre>
   KeyPhrase Specification
-  Title: KeyPhrase for generating deterministic keys
+  Title: KeyPhrase for generating deterministic Addresses
   Author: Gabriel Cardona <https://www.earth.engineering>
   Version: 0.0.1
   Created: 2019-12-01
