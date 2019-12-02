@@ -74,7 +74,7 @@ using Normalization Form Compatibility Decomposition (NFKD).
 A user may decide to protect their KeyPhrase with a passphrase. If a passphrase is not
 present, an empty string "" is used instead.
 
-To create a binary seed from the KeyPhrase, we use the PBKDF2 function with a KeyPhrase (in UTF-8 NFKD) used as the password and the string "mnemonic" + passphrase (again
+To create a binary seed from the KeyPhrase, we use the PBKDF2 function with a KeyPhrase (in UTF-8 NFKD) used as the password and the string "keyphrase" + passphrase (again
 in UTF-8 NFKD) used as the salt. The iteration count is set to 2048 and HMAC-SHA512 is used as
 the pseudo-random function. The length of the derived key is 512 bits (= 64 bytes).
 
