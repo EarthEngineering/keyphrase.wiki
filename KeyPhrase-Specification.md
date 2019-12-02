@@ -105,7 +105,9 @@ will make the desired address available.
 
 ==Wordlists==
 
-* [English](./english.txt)
+* [English](https://github.com/EarthEngineering/keyphrase/blob/master/src/langs/english.txt)
+* [Spanish](./src/langs/spanish.txt)
+
 
 ==Reference Implementation==
 
